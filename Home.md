@@ -1,6 +1,5 @@
-# MISS 2024 Bughunting
+# MISS 2024: HiPUTs Bughunting
 ### Katarzyna Główczyk, Karolina Źróbek
-## HiPUTs
 Gitlab Branches: 
 - pre-merged-develop
 - web_visualization_rebase
