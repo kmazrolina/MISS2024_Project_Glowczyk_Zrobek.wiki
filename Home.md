@@ -1,1 +1,6 @@
-Welcome to the MISS2024_Project_Glowczyk_Zrobek wiki!
+#MISS 2024 Bughunting
+## HiPUTs
+Gitlab Branches: 
+- pre-merged-develop
+- web_visualization_rebase
+- freature/multi-lane-visualization
