@@ -2,9 +2,19 @@ The web visualization now supports multilane feature ([see commit in Gitlab](htt
 
 We have also included information about `roadID` and `laneID` into car info pop-up window and have **implemented car position shift** in order to better visualize their position on the road ([see commit in Gitlab](https://gitlab.ii.agh.edu.pl/g/ncn-scat/HiPUTS/-/commit/d581d247a4320dd4fbe7f38919cdec2f00f4f30b)). 
 
+![Zrzut ekranu 2024-04-7 o 11 36 40](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/590cef45-5cd8-4217-885b-3466becfab0e)
+![Zrzut ekranu 2024-04-7 o 14 05 12](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/c95ccc59-ccb0-46a7-a82c-896a704d6f64)
+
+
 
 Following issues can be observed in the current visualization:
-1. **Cars are driving against direction of the traffic.** One way roads and lanes are not respected. 
+1. **Cars are driving against direction of the traffic.** One way roads and lanes are not respected. This issue existed also with previous version of the visualization.
+
+![Zrzut ekranu 2024-04-7 o 12 33 01](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/4dcc5308-c2e7-4f9b-8312-7bda4186a25f)
+![Zrzut ekranu 2024-04-7 o 14 06 05](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/19977ec3-1b9d-49ea-b83b-bd315ff880fa)
+
+
+
 2. **The previous web-visualization version supported car respawn for debugging purposes.** After number of simulation steps all cars drive out of the map, which is more realistic, however is it not ideal for debugging purposes. 
 3. **OSM does not include visualization of lanes.** Only roads are graphically mapped. The zooming is also limited so the observation of car behavior on lanes is hindered.
 
