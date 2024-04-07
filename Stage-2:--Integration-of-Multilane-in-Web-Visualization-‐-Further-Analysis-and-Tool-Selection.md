@@ -21,7 +21,7 @@ Following issues can be observed in the current visualization:
 ## Proposed Solutions:
 
 
-## Tools:
+## Ad. 3 Tools:
 ### [JOSM](https://josm.openstreetmap.de/wiki/Styles/Lane_and_Road_Attributes)
 JOSM is an extensible editor for ​OpenStreetMap. It supports loading GPX tracks, background imagery, and OSM data from local sources as well as from online sources and allows to edit the OSM data (nodes, ways, and relations) and their metadata tags. The edited data can be exported in GPX format. JOSM could be used in this project to draw lanes on the map, as they are currently not visualized.
 
