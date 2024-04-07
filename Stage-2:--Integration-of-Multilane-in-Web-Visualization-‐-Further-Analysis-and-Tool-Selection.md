@@ -1,6 +1,6 @@
 The web visualization now supports multilane feature ([see commit in Gitlab](https://gitlab.ii.agh.edu.pl/g/ncn-scat/HiPUTS/-/commit/39a27283e162c734644153109570b1aa0a7f9460)). 
 
-We have also included information about `roadID` and `laneID` into car info pop-up window and have implemented car position shift in order to better visualize their position on the road ([see commit in Gitlab](https://gitlab.ii.agh.edu.pl/g/ncn-scat/HiPUTS/-/commit/d581d247a4320dd4fbe7f38919cdec2f00f4f30b)). 
+We have also included information about `roadID` and `laneID` into car info pop-up window and have **implemented car position shift** in order to better visualize their position on the road ([see commit in Gitlab](https://gitlab.ii.agh.edu.pl/g/ncn-scat/HiPUTS/-/commit/d581d247a4320dd4fbe7f38919cdec2f00f4f30b)). 
 
 
 Following issues can be observed in the current visualization:
