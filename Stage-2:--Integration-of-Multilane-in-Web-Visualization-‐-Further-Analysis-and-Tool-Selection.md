@@ -17,13 +17,16 @@ JOSM is an extensible editor for ​OpenStreetMap. It supports loading GPX track
 
 #### [Lane and Road Attributes JOSM Style](https://josm.openstreetmap.de/wiki/Styles/Lane_and_Road_Attributes) 
 The style Lane and Road Attributes visualizes, amongst others, a variety of lane-dependent tags directly while editing, and also detects some common tagging mistakes like e.g. inconsistent number of lane-dependent values. The image below shows a [oneway](https://wiki.openstreetmap.org/wiki/Key:oneway)=yes road tagged with the keys [turn:lanes](https://wiki.openstreetmap.org/wiki/Key:turn)=*, [width:lanes](https://wiki.openstreetmap.org/wiki/Key:width)=* and [placement](https://wiki.openstreetmap.org/wiki/Key:placement)=*. 
+![image](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/fa85b809-7328-4132-8fa5-555d252fdf3e)
 
 ### [GPX](https://www.manuelkruisz.com/blog/posts/gpx-maps-react)
 GPX files are used to track a variety of sports and activities. When we take a look under the hood, we see that they use a simple XML based schema. Such files can easily be rendered in a React application.
 ![image](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/1f0b487a-a1cb-4b88-bdd6-55d23c9edf68)
+
 Perhaps this format could allow for drawing lanes on the osm map. 
 ### (OSM Lane Visualizer)[https://osm.mueschelsoft.de/cgi-bin/render.pl?relref=A%204&start=1&country=de]
 [Avaliable on github.](https://github.com/mueschel/OSMLaneVisualizer?tab=readme-ov-file). It is a tool available to visualize and check OpenStreetMap data. It detects very wide range of data like [lanes](https://wiki.openstreetmap.org/wiki/Key:lanes)=*, [destination](https://wiki.openstreetmap.org/wiki/Key:destination)=*, [turn](https://wiki.openstreetmap.org/wiki/Key:turn)=* and subkeys, for entire list see [interpreted-tag](https://github.com/mueschel/OsmLaneVisualizer#interpreted-tags). Currently it only supportsdata from Germany and Belgium. Possibly, it could be addapted for Polish roads and used in this project. 
+![Zrzut ekranu 2024-04-7 o 13 41 30](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/0e914b46-8d77-4f5e-9fcd-347760bb1135)
 
 ### React components and libraries
 #### [react-quick-pinch-zoom](https://www.npmjs.com/package/react-quick-pinch-zoom)
