@@ -11,4 +11,4 @@
 ## Proposed Solution
 - Integrating multilane into web visualization.
 - Creating minimal test scenarios using a small map and a small number of cars (2-3) and observing their execution in the web application.
-- Creating other test scenarios that do not include bandwidth to verify the correctness of the web visualization in the current version of the simulator.
+- Modifying web visualization in order to make its useful as a debugging tool supporting multilane feature in particular.
