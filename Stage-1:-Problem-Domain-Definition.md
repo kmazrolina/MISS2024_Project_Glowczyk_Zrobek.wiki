@@ -10,5 +10,5 @@
 
 ## Proposed Solution
 - Integrating multilane into web visualization.
-- Creating minimal test scenarios using a small map and a small number of cars (2-3) and observing their execution in the web application.
 - Modifying web visualization in order to make its useful as a debugging tool supporting multilane feature in particular.
+- Creating minimal test scenarios using a small map and a small number of cars (2-3) and observing their execution in the web application.
