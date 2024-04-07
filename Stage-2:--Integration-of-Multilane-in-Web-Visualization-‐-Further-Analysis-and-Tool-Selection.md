@@ -12,10 +12,24 @@ Following issues can be observed in the current visualization:
 
 
 ## Tools:
-### JOSM
-https://josm.openstreetmap.de/wiki/Styles/Lane_and_Road_Attributes
+### [JOSM](https://josm.openstreetmap.de/wiki/Styles/Lane_and_Road_Attributes)
+JOSM is an extensible editor for ​OpenStreetMap. It supports loading GPX tracks, background imagery, and OSM data from local sources as well as from online sources and allows to edit the OSM data (nodes, ways, and relations) and their metadata tags. The edited data can be exported in GPX format. JOSM could be used in this project to draw lanes on the map, as they are currently not visualized.
+
+#### [Lane and Road Attributes JOSM Style](https://josm.openstreetmap.de/wiki/Styles/Lane_and_Road_Attributes) 
+The style Lane and Road Attributes visualizes, amongst others, a variety of lane-dependent tags directly while editing, and also detects some common tagging mistakes like e.g. inconsistent number of lane-dependent values. The image below shows a [oneway](https://wiki.openstreetmap.org/wiki/Key:oneway)=yes road tagged with the keys [turn:lanes](https://wiki.openstreetmap.org/wiki/Key:turn)=*, [width:lanes](https://wiki.openstreetmap.org/wiki/Key:width)=* and [placement](https://wiki.openstreetmap.org/wiki/Key:placement)=*. 
+
+#### [GPX]()
+### (OSM Lane Visualizer)[https://osm.mueschelsoft.de/cgi-bin/render.pl?relref=A%204&start=1&country=de]
+[Avaliable on github.](https://github.com/mueschel/OSMLaneVisualizer?tab=readme-ov-file). It is a tool available to visualize and check OpenStreetMap data. It detects very wide range of data like [lanes](https://wiki.openstreetmap.org/wiki/Key:lanes)=*, [destination](https://wiki.openstreetmap.org/wiki/Key:destination)=*, [turn](https://wiki.openstreetmap.org/wiki/Key:turn)=* and subkeys, for entire list see [interpreted-tag](https://github.com/mueschel/OsmLaneVisualizer#interpreted-tags). Currently it only supportsdata from Germany and Belgium. Possibly, it could be addapted for Polish roads and used in this project. 
+
+### React components and libraries
+#### [react-quick-pinch-zoom](https://www.npmjs.com/package/react-quick-pinch-zoom)
+A react component that lets you zooming and dragging on any DOM element using multi-touch gestures on mobile devices and mouse-events\wheel on desktop devices. Based on this module [manuelstofer/pinchzoom](https://github.com/manuelstofer/pinchzoom). It could be used to better visualize cars driving on lanes as current zooming is limited.
+#### [react-map-interaction](https://www.npmjs.com/package/react-map-interaction)
+Add map like zooming and panning to any React element. This works on both touch devices (pinch to zoom, drag to pan) as well as with a mouse or trackpad (wheel scroll to zoom, mouse drag to pan).
+#### [react-magnifier](https://www.npmjs.com/package/react-magnifier)
+Allows different files for large image and magnifying glass (e.g. thumbnail and high-resolution image).
+#### [Component Tracking](https://medium.com/@sanishkr/react-components-tracking-impressions-and-clicks-2fc9af1cc2c).
+Tools that could allow for tracking a fragment of a map that one chosen car is currently on, with enhanced zoom would significantly improve debugging and car behavior understanding. 
 
 
-### OSM Lane Visualizer
-https://osm.mueschelsoft.de/cgi-bin/render.pl?relref=A%204&start=1&country=de
-https://github.com/mueschel/OSMLaneVisualizer?tab=readme-ov-file
