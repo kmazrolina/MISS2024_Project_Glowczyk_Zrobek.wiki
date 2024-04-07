@@ -24,6 +24,7 @@ GPX files are used to track a variety of sports and activities. When we take a l
 ![image](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/1f0b487a-a1cb-4b88-bdd6-55d23c9edf68)
 
 Perhaps this format could allow for drawing lanes on the osm map. 
+
 ### (OSM Lane Visualizer)[https://osm.mueschelsoft.de/cgi-bin/render.pl?relref=A%204&start=1&country=de]
 [Avaliable on github.](https://github.com/mueschel/OSMLaneVisualizer?tab=readme-ov-file). It is a tool available to visualize and check OpenStreetMap data. It detects very wide range of data like [lanes](https://wiki.openstreetmap.org/wiki/Key:lanes)=*, [destination](https://wiki.openstreetmap.org/wiki/Key:destination)=*, [turn](https://wiki.openstreetmap.org/wiki/Key:turn)=* and subkeys, for entire list see [interpreted-tag](https://github.com/mueschel/OsmLaneVisualizer#interpreted-tags). Currently it only supportsdata from Germany and Belgium. Possibly, it could be addapted for Polish roads and used in this project. 
 ![Zrzut ekranu 2024-04-7 o 13 41 30](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/0e914b46-8d77-4f5e-9fcd-347760bb1135)
@@ -35,7 +36,7 @@ A react component that lets you zooming and dragging on any DOM element using mu
 Add map like zooming and panning to any React element. This works on both touch devices (pinch to zoom, drag to pan) as well as with a mouse or trackpad (wheel scroll to zoom, mouse drag to pan).
 #### [react-magnifier](https://www.npmjs.com/package/react-magnifier)
 Allows different files for large image and magnifying glass (e.g. thumbnail and high-resolution image).
-#### [Component Tracking](https://medium.com/@sanishkr/react-components-tracking-impressions-and-clicks-2fc9af1cc2c).
+#### [Component Tracking](https://medium.com/@sanishkr/react-components-tracking-impressions-and-clicks-2fc9af1cc2c)
 Tools that could allow for tracking a fragment of a map that one chosen car is currently on, with enhanced zoom would significantly improve debugging and car behavior understanding. 
 
 
