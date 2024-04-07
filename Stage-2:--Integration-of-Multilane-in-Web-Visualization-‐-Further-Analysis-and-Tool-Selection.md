@@ -8,10 +8,14 @@ Following issues can be observed in the current visualization:
 2. **The previous web-visualization version supported car respawn for debugging purposes.** After number of simulation steps all cars drive out of the map, which is more realistic, however is it not ideal for debugging purposes. 
 3. **OSM does not include visualization of lanes.** Only roads are graphically mapped. The zooming is also limited so the observation of car behavior on lanes is hindered.
 
-## JOSM
+## Proposed Solutions:
+
+
+## Tools:
+### JOSM
 https://josm.openstreetmap.de/wiki/Styles/Lane_and_Road_Attributes
 
 
-## OSM Lane Visualizer
+### OSM Lane Visualizer
 https://osm.mueschelsoft.de/cgi-bin/render.pl?relref=A%204&start=1&country=de
 https://github.com/mueschel/OSMLaneVisualizer?tab=readme-ov-file
