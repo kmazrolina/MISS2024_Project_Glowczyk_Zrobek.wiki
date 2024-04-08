@@ -24,9 +24,13 @@ Following issues can be observed in the current visualization:
 3. Tracing individual cars to observe their lane changing behavior.
  
 ## Proposed Solutions For Cars Driving out of the map
-TODO
+1. Implement Boundary Detection: Incorporate a boundary detection algorithm that prevents cars from moving beyond the edges of the simulation map. When a car approaches the boundary, the algorithm should guide it to either turn away or stop before the edge.
+2. Map Looping Functionality: For simulations where continuous driving is necessary, introduce map looping, where a car exiting the map on one side re-enters on the opposite side. This simulates a world where roads are interconnected in a loop.
+3. Dynamic Path Correction: Develop a system that dynamically adjusts a car's trajectory as it approaches the map edge. This could involve recalculating paths to steer the car towards the center of the map, ensuring cars remain within the simulation bounds.
 ## Proposed Solutions For Cars Driving Against the traffic
-TODO
+1. Traffic Flow Rules Enforcement: Implement traffic rule enforcement within the simulation to prevent cars from driving against traffic. This could involve pathfinding algorithms that recognize and adhere to the directionality of roads.
+2. Directional Path Checks: Before a car enters a new path or changes lanes, introduce checks to ensure the path complies with the direction of traffic. This prevents cars from accidentally entering lanes facing the opposite direction.
+3. Visual Cues and Warnings: Provide visual cues or warnings for cars attempting to move against traffic, similar to real-world road signs. This could be coupled with an automatic correction mechanism that redirects the car back into the correct flow of traffic.
 
 ## Tools:
 ### [JOSM](https://josm.openstreetmap.de/wiki/Styles/Lane_and_Road_Attributes)
