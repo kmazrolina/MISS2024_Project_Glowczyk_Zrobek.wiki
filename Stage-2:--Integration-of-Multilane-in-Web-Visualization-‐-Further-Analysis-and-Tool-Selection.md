@@ -14,13 +14,15 @@ Following issues can be observed in the current visualization:
 ![Zrzut ekranu 2024-04-7 o 14 06 05](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/19977ec3-1b9d-49ea-b83b-bd315ff880fa)
 
 
-
 2. **The previous web-visualization version supported car respawn for debugging purposes.** After number of simulation steps all cars drive out of the map, which is more realistic, however is it not ideal for debugging purposes. 
 3. **OSM does not include visualization of lanes.** Only roads are graphically mapped. The zooming is also limited so the observation of car behavior on lanes is hindered.
+4. **Incorrect Road Mapping**. During the simulation, warnings were observed regarding incorrect road mappings in the simulation graph. This issue is evidenced by warning messages in the logs, suggesting that road connections are not accurately reflected compared to the actual road structure or the expectations of the algorithm. Such a situation can lead to navigation errors for cars and other issues related to the simulation logic.
 
-## Proposed Solutions:
-
-
+## Proposed Modifications to Multilane Traffic Visualization
+1. Exploring zooming options for better illustrating lanes and their traffic as currently even with maximal zoom it is diffcult to observe car behavior on multiple lanes. 
+2. Creating additional page or window for lane visualization.
+3. Tracing individual cars to observe their lane changing behavior.
+ 
 ## Ad. 3 Tools:
 ### [JOSM](https://josm.openstreetmap.de/wiki/Styles/Lane_and_Road_Attributes)
 JOSM is an extensible editor for ​OpenStreetMap. It supports loading GPX tracks, background imagery, and OSM data from local sources as well as from online sources and allows to edit the OSM data (nodes, ways, and relations) and their metadata tags. The edited data can be exported in GPX format. JOSM could be used in this project to draw lanes on the map, as they are currently not visualized.
