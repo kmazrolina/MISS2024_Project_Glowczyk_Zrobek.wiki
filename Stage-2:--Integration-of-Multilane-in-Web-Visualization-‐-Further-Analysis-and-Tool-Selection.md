@@ -23,7 +23,12 @@ Following issues can be observed in the current visualization:
 2. Creating additional page or window for lane visualization.
 3. Tracing individual cars to observe their lane changing behavior.
  
-## Ad. 3 Tools:
+## Proposed Solutions For Cars Driving out of the map
+TODO
+## Proposed Solutions For Cars Driving Against the traffic
+TODO
+
+## Tools:
 ### [JOSM](https://josm.openstreetmap.de/wiki/Styles/Lane_and_Road_Attributes)
 JOSM is an extensible editor for ​OpenStreetMap. It supports loading GPX tracks, background imagery, and OSM data from local sources as well as from online sources and allows to edit the OSM data (nodes, ways, and relations) and their metadata tags. The edited data can be exported in GPX format. JOSM could be used in this project to draw lanes on the map, as they are currently not visualized.
 
