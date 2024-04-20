@@ -21,7 +21,7 @@ Possible weak spots:
 
 The cause of this issue is yet to be investigated.
 
-## Explored tools
+# Explored tools
 
 ### JOSM
 JOSM is a great tool for editing osm data. It is a graphical interface that offers amongst other map visualization style that covers lanes including turnlanes. We've explored the possibilities of this tool successfully rendering a map with lanes clearly drawn. However initial research on JOSM integration in React yielded no meaningful results. JOSM is primarily for editing rather than displaying ([see this post](https://www.reddit.com/r/openstreetmap/comments/bq6eqq/is_there_a_best_way_to_integrate_josm_into_my_own/)).
@@ -31,7 +31,7 @@ JOSM is a great tool for editing osm data. It is a graphical interface that offe
 
 
 
-## Further directions
+# Further directions
 🐛  Fixing bugs: **cars driving against traffic** & incorrectly drawn lanes
 
 🔧  Exploring and applying new tools: 
