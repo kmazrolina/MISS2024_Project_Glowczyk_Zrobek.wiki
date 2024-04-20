@@ -14,7 +14,8 @@ Possible weak spots:
 * Lane coordinate calculation
 * Rendering in web visualization
 
-![Zrzut ekranu 2024-04-20 o 17 37 18](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/dc7db402-cd4d-4b3d-846d-22c018572254)
+<img src='https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/dc7db402-cd4d-4b3d-846d-22c018572254' alt="lanes not correctly placed" width="500">
+
 
 ### Cars driving against the traffic
 
@@ -25,12 +26,14 @@ The cause of this issue is yet to be investigated.
 ### JOSM
 JOSM is a great tool for editing osm data. It is a graphical interface that offers amongst other map visualization style that covers lanes including turnlanes. We've explored the possibilities of this tool successfully rendering a map with lanes clearly drawn. However initial research on JOSM integration in React yielded no meaningful results. JOSM is primarily for editing rather than displaying ([see this post](https://www.reddit.com/r/openstreetmap/comments/bq6eqq/is_there_a_best_way_to_integrate_josm_into_my_own/)).
 
-![Zrzut ekranu 2024-04-20 o 13 56 40](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/39495090-8bbb-4b03-b492-b194faeb8bca) 
-![Zrzut ekranu 2024-04-20 o 13 57 16](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/555abb8d-752b-46d7-a2dd-b8ec0f3cd3ed)
+<img src='https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/39495090-8bbb-4b03-b492-b194faeb8bca/' alt="josm" width="500">
+<img src='https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/555abb8d-752b-46d7-a2dd-b8ec0f3cd3ed' alt="josm" width="500">
+
 
 
 ## Further directions
 🐛  Fixing bugs: **cars driving against traffic** & incorrectly drawn lanes
+
 🔧  Exploring and applying new tools: 
 * Adding more extensive zooming to the visualization
 * Single car tracking
