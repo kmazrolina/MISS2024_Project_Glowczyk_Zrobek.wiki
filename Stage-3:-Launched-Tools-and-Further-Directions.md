@@ -8,13 +8,20 @@ Visualization of lanes on roads has been added to web application using `React L
 
 ### Incorrect road placement ([see issue in Gitlab](https://gitlab.ii.agh.edu.pl/g/ncn-scat/HiPUTS/-/issues/183))
 Drawing of the lines based on road coordinates revealed cases of incorrect road placement. Further investigation where the bug is rooted is needed. 
+<img src='https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/dc7db402-cd4d-4b3d-846d-22c018572254' alt="lanes not correctly placed" width="500">
 
-Possible weak spots:
+#### Possible weak spots:
 * Osm data not containing enough info about lanes or containing corrupted data
+
+> It is plausible that this is the case because in the previous version of the visualization the same error could be observed, while there was no lane coordinate calculation, nor road coordinate data was passed to web application. Only car position data was sent do react app. Therefore the cars are probably not correctly placed on the map in the first place.
+> 
+> <img src='https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/60c01563-0d47-41a7-85b7-39dff4e41e23' alt="lanes not correctly placed in visualization v1" height="400">
+
+
+
 * Lane coordinate calculation
 * Rendering in web visualization
 
-<img src='https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/dc7db402-cd4d-4b3d-846d-22c018572254' alt="lanes not correctly placed" width="500">
 
 
 ### Cars driving against the traffic
