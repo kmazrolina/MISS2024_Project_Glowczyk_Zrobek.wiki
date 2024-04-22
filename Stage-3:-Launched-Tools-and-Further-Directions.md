@@ -46,5 +46,6 @@ JOSM is a great tool for editing osm data. It is a graphical interface that offe
 * Single car tracking
 * [optional] Attempt to integrate JOSM
 
-
+📋 Adding debug message to lanes in lane visualization
+📋 Testing lane visualization with map generator for > 2 lanes
  
