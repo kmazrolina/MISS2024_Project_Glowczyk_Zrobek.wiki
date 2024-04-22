@@ -1,4 +1,4 @@
-#### Wyłączamy podkład mapowy, poglądy
+#### Wyłączamy podkład mapowy, podglądy
 
 Parametry drogi Road Lane w wizualizacji czyli da się po kliknięciu wyświetlić info o nich - wszystkie możliwe lane i roady
 Powinno wyświetlać się laneId i dane, jego Road i dla tego Road wszystkiego jego laneID
