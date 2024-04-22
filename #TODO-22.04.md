@@ -7,4 +7,4 @@ Powinno wyświetlać się laneId i dane, jego Road i dla tego Road wszystkiego j
 
 2/4 żeby to były osobne skrzyżowania 
 
-### Analiza czy Road może być dwukierunkowy, jak oddzielane są pasy, czy można jeprzeciąć 
+### Analiza czy Road może być dwukierunkowy, jak oddzielane są pasy, czy można je przeciąć 
