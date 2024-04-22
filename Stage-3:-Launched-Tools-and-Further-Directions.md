@@ -8,6 +8,7 @@ Visualization of lanes on roads has been added to web application using `React L
 
 ### Incorrect road placement ([see issue in Gitlab](https://gitlab.ii.agh.edu.pl/g/ncn-scat/HiPUTS/-/issues/183))
 Drawing of the lines based on road coordinates revealed cases of incorrect road placement. Further investigation where the bug is rooted is needed. 
+
 <img src='https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/dc7db402-cd4d-4b3d-846d-22c018572254' alt="lanes not correctly placed" width="500">
 
 #### Possible weak spots:
