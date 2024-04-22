@@ -23,10 +23,12 @@ Drawing of the lines based on road coordinates revealed cases of incorrect road 
 * Rendering in web visualization
 
 
-
 ### Cars driving against the traffic
 
 The cause of this issue is yet to be investigated.
+
+#### Possible weak spots:
+
 No incorrect information was found in the osm logs themselves. Observing a car on the road, e.g. Henryk Sienkiewicz's in Wrocław, in lanes.csv and edges.csv it is described that the road is one-way and has two lanes, but the car is moving in the opposite direction. 
 ![image](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/147281323/1dce7d2f-25a2-48f2-8064-f84eb5fa5bf3)
 After analyzing other map sites, e.g. Google Maps, it also follows from the graphics themselves that the road should be one-way. However, after using Google Street View, you can see that the road is two-way and even has a route through which trams run.
