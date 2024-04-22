@@ -22,8 +22,10 @@ Drawing of the lines based on road coordinates revealed cases of incorrect road 
 * Lane coordinate calculation
 * Rendering in web visualization
 
-*After using another osm map, a similar relationship can be seen, i.e. a case where a road passes through a river, but in fact it is not there.
+* After using another osm map, a similar relationship can be seen, i.e. a case where a road passes through a river, but in fact it is not there.
 ![image](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/147281323/eb9ae9b9-7dc9-473a-a782-2f8f568cbe54)
+In both cases, after searching for information about these roads, you can find in the tags that highway:PAIR:service
+![image](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/147281323/c9d6dc3d-f67e-47fb-9f3e-b962a61d2e0e)
 
 
 ### Cars driving against the traffic
