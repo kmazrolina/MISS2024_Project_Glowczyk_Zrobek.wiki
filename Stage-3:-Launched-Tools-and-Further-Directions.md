@@ -31,7 +31,7 @@ No incorrect information was found in the osm logs themselves. Observing a car o
 ![image](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/147281323/1dce7d2f-25a2-48f2-8064-f84eb5fa5bf3)
 After analyzing other map sites, e.g. Google Maps, it also follows from the graphics themselves that the road should be one-way. However, after using Google Street View, you can see that the road is two-way and even has a route through which trams run.
 ![image](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/147281323/893bb532-2654-4a26-a71f-284ba79ac9e6)
-
+It can be assumed that the cars do not move in the opposite direction as marked on the map, but the roads themselves on the map are incorrectly described than they actually are.
 # Explored tools
 
 ### JOSM
