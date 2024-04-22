@@ -27,6 +27,7 @@ Drawing of the lines based on road coordinates revealed cases of incorrect road 
 ### Cars driving against the traffic
 
 The cause of this issue is yet to be investigated.
+![image](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/147281323/1dce7d2f-25a2-48f2-8064-f84eb5fa5bf3)
 
 # Explored tools
 
