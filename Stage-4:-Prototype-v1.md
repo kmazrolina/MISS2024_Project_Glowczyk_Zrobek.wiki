@@ -26,3 +26,15 @@ This includes:
 ![image](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/147281323/64aa31dc-635d-4b59-8267-7cb494abe814)
 
 # Analysis and observations regarding road directionality
+
+- All roads are one-way. The lane in the opposite direction must therefore be on a separate road.
+
+- Duplicates of roads are created with the same RoadID but different LaneIDs. The osm tags only mention what street the road fragment was assigned to. Later, in the report after starting the application, you can see copies of these roads. Initial hypothesis: incorrect tag interpretation logic from OSM.
+
+- The program makes the problematic assumption that, an edge is created for each road segment between two nodes. If the road is not one-way, an edge in the opposite direction is additionally created, simulating two-way traffic. Initially, it can be assumed that it may affect the movement of cars against the direction of traffic.
+
+- Even though there is a left lane, information about the lack of a left neighbor appears.
+
+- In the case of additional lanes being created along the entire map, illogical lanes disappeared after commenting out MapConnectivityCorrector.
+
+- All tests that were originally in the program work properly thanks to minor corrections.
