@@ -1,4 +1,4 @@
-# New Features - Show map & Search Lane
+# New Features - Show map & Search Lane & Lane information
 
 ### **Show Map Toggle**: 
 This feature allows users to turn the map background on or off. With the background map turned off, users can focus solely on the drawn graph of the road network. This is useful when you need to closely examine specific road segments without the distraction of map details.
