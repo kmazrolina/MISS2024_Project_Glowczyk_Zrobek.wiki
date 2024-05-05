@@ -1,4 +1,4 @@
-### New Features - Show map & Search Lane
+# New Features - Show map & Search Lane
 
 ![image](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/147281323/e77ce711-c873-42ad-a6e3-3e1f8679e21b)
 
