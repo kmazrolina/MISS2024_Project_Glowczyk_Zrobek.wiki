@@ -14,10 +14,10 @@
  
 This includes:
 
-Lane ID: Unique identifier for the lane.
-Road ID: Identifier for the road to which the lane belongs.
-Number of Lanes: Total lanes in that road segment.
-Neighboring Lane Information: Indicates whether there is an adjacent lane to the left, enhancing understanding of the road's layout.
+- Lane ID: Unique identifier for the lane.
+- Road ID: Identifier for the road to which the lane belongs.
+- Number of Lanes: Total lanes in that road segment.
+- Neighboring Lane Information: Indicates whether there is an adjacent lane to the left, enhancing understanding of the road's layout.
 
 ![image](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/147281323/64aa31dc-635d-4b59-8267-7cb494abe814)
 
