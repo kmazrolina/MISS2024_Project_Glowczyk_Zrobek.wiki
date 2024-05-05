@@ -25,3 +25,4 @@ This includes:
 
 ![image](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/147281323/64aa31dc-635d-4b59-8267-7cb494abe814)
 
+# Analysis and observations regarding road directionality
