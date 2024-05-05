@@ -29,6 +29,8 @@ This includes:
 
 - All roads are one-way. The lane in the opposite direction must therefore be on a separate road.
 
+- Two cars can travel in one lane in both directions on a one-way road.
+
 - Duplicates of roads are created with the same RoadID but different LaneIDs. The osm tags only mention what street the road fragment was assigned to. Later, in the report after starting the application, you can see copies of these roads. Initial hypothesis: incorrect tag interpretation logic from OSM.
 
 - The program makes the problematic assumption that, an edge is created for each road segment between two nodes. If the road is not one-way, an edge in the opposite direction is additionally created, simulating two-way traffic. Initially, it can be assumed that it may affect the movement of cars against the direction of traffic.
