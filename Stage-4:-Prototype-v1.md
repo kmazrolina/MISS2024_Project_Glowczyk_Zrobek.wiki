@@ -40,3 +40,25 @@ This includes:
 - In the case of additional lanes being created along the entire map, illogical lanes disappeared after commenting out MapConnectivityCorrector.
 
 - All tests that were originally in the program work properly thanks to minor corrections.
+
+## Case studies
+
+### Shadowed one-way lanes 
+Search lane tool allowed for discovering superfluous lanes going against the traffic. As can be seen in the example below they are hidden beneath lanes going in the proper direction. We've discovered that during internal model creation from osm data one way lanes are duplicated to have a mirror lane in the opposite direction, that is however located in the same place on the map (has the same start and end point coordinates). 
+![search_lane](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/fe756275-3999-4d20-9007-b4f5d34f1407)
+
+
+This can also be observed as the true lanes and the superfluous lanes shadow each other in random order (regarding z-index). For example below lanes on the road seemingly change direction, as the nodes seem to be orderd in the following way:
+
+>  1895872652 --->  1987722478 <--- 3135017276 ---> 4995253680
+
+Where correct order should be:
+
+>  1895872652 --->  1987722478 ---> 3135017276 ---> 4995253680
+
+
+This can also be explained by *fake-against-the-traffic-lanes* rendering either on top or underneath the real lanes. 
+
+ 
+![lanes_wrong_direction](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/ec08ff2c-e281-4ab3-a82a-ab5e3596f970)
+
