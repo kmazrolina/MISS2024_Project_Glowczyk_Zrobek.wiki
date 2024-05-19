@@ -19,5 +19,3 @@ This strategy leaves only the largest weakly connected component in the graph. I
 ![Zrzut ekranu 2024-05-20 o 00 53 22](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/62b985f4-3775-4c11-8c41-9acaf21ac155)
 
 
-
-
