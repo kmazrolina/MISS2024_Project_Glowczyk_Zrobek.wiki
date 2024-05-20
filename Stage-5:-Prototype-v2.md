@@ -25,3 +25,9 @@ In the case of roads with more than two lanes in one direction, subsequent road 
 ### AddReversersOnDeadsEndsFixer
 The bug fix involved modifying the AddReversersOnDeadsEndsFixer code. Originally, this code reversed each edge and added it without checking whether its inverse existed. The bug was fixed by adding the edgeExists method. The edgeExists method checks if there is an edge that goes from targetNode to sourceNode, which means that an edge in the opposite direction already exists.
 Here we also use the getSource and getTarget methods to obtain the source and target nodes of the edges, and getOutgoingEdges with targetNode which checks whether any of these edges has a sourceNode as a target.
+
+Before modification:
+<img width="875" alt="Zrzut ekranu 2024-05-20 o 06 34 52" src="https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/147281323/62aa1985-f718-4d65-b07b-b6de8b530abb">
+
+After modification:
+<img width="875" alt="Zrzut ekranu 2024-05-20 o 06 35 58" src="https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/147281323/136a6fd0-63fc-429e-b5f5-c36b6ec2b382">
