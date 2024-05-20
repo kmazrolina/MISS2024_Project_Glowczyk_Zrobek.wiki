@@ -1,6 +1,10 @@
-## Driving against traffic: Road duplications
+## Driving against traffic and Road duplications
 
 In the case of roads with more than two lanes in one direction, subsequent road sections were created from the inside that were not originally on the map.
+
+✅ Fixed: driving against traffic
+
+✅ Fixed: additional lanes
 
 ### AddReversersOnDeadsEndsFixer
 The bug fix involved modifying the AddReversersOnDeadsEndsFixer code. Originally, this code reversed each edge and added it without checking whether its inverse existed. **The bug was fixed** by adding the edgeExists method. The edgeExists method checks if there is an edge that goes from targetNode to sourceNode, which means that an edge in the opposite direction already exists.
