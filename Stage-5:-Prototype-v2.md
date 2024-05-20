@@ -27,7 +27,9 @@ The bug fix involved modifying the AddReversersOnDeadsEndsFixer code. Originally
 Here we also use the getSource and getTarget methods to obtain the source and target nodes of the edges, and getOutgoingEdges with targetNode which checks whether any of these edges has a sourceNode as a target.
 
 Before modification:
+
 <img width="490" alt="Zrzut ekranu 2024-05-20 o 06 40 51" src="https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/147281323/11b53487-e087-4edb-b69e-22fd61b0fa0e">
 
 After modification:
+
 <img width="490" alt="Zrzut ekranu 2024-05-20 o 06 41 03" src="https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/147281323/40dc6a04-f214-4e28-b4bc-f98fb40c4ea6">
