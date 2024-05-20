@@ -23,7 +23,7 @@ This strategy leaves only the largest weakly connected component in the graph. I
 In the case of roads with more than two lanes in one direction, subsequent road sections were created from the inside that were not originally on the map.
 
 ### AddReversersOnDeadsEndsFixer
-The bug fix involved modifying the AddReversersOnDeadsEndsFixer code. Originally, this code reversed each edge and added it without checking whether its inverse existed. The bug was fixed by adding the edgeExists method. The edgeExists method checks if there is an edge that goes from targetNode to sourceNode, which means that an edge in the opposite direction already exists.
+The bug fix involved modifying the AddReversersOnDeadsEndsFixer code. Originally, this code reversed each edge and added it without checking whether its inverse existed. **The bug was fixed** by adding the edgeExists method. The edgeExists method checks if there is an edge that goes from targetNode to sourceNode, which means that an edge in the opposite direction already exists.
 Here we also use the getSource and getTarget methods to obtain the source and target nodes of the edges, and getOutgoingEdges with targetNode which checks whether any of these edges has a sourceNode as a target.
 
 Before modification:
