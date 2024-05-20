@@ -1,4 +1,18 @@
-## Road directionality and Duplication of roads
+## Driving against traffic: Road duplications
+
+In the case of roads with more than two lanes in one direction, subsequent road sections were created from the inside that were not originally on the map.
+
+### AddReversersOnDeadsEndsFixer
+The bug fix involved modifying the AddReversersOnDeadsEndsFixer code. Originally, this code reversed each edge and added it without checking whether its inverse existed. **The bug was fixed** by adding the edgeExists method. The edgeExists method checks if there is an edge that goes from targetNode to sourceNode, which means that an edge in the opposite direction already exists.
+Here we also use the getSource and getTarget methods to obtain the source and target nodes of the edges, and getOutgoingEdges with targetNode which checks whether any of these edges has a sourceNode as a target.
+
+Before modification:
+
+<img width="490" alt="Zrzut ekranu 2024-05-20 o 06 40 51" src="https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/147281323/11b53487-e087-4edb-b69e-22fd61b0fa0e">
+
+After modification:
+
+<img width="490" alt="Zrzut ekranu 2024-05-20 o 06 41 03" src="https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/147281323/40dc6a04-f214-4e28-b4bc-f98fb40c4ea6">
 
 
 ## Incorrect connections
@@ -17,19 +31,3 @@ This strategy detects strongly connected components and all external edges point
 This strategy leaves only the largest weakly connected component in the graph. It is **recommended for the proper functioning of the web visualization**.
 
 ![Zrzut ekranu 2024-05-20 o 00 53 22](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/62b985f4-3775-4c11-8c41-9acaf21ac155)
-
-## Road duplications
-
-In the case of roads with more than two lanes in one direction, subsequent road sections were created from the inside that were not originally on the map.
-
-### AddReversersOnDeadsEndsFixer
-The bug fix involved modifying the AddReversersOnDeadsEndsFixer code. Originally, this code reversed each edge and added it without checking whether its inverse existed. **The bug was fixed** by adding the edgeExists method. The edgeExists method checks if there is an edge that goes from targetNode to sourceNode, which means that an edge in the opposite direction already exists.
-Here we also use the getSource and getTarget methods to obtain the source and target nodes of the edges, and getOutgoingEdges with targetNode which checks whether any of these edges has a sourceNode as a target.
-
-Before modification:
-
-<img width="490" alt="Zrzut ekranu 2024-05-20 o 06 40 51" src="https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/147281323/11b53487-e087-4edb-b69e-22fd61b0fa0e">
-
-After modification:
-
-<img width="490" alt="Zrzut ekranu 2024-05-20 o 06 41 03" src="https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/147281323/40dc6a04-f214-4e28-b4bc-f98fb40c4ea6">
