@@ -29,5 +29,5 @@ Adjustments in turning off DeadEndsCorrector Strategy were made to ensure positi
 ### Tests results
 ![Zrzut ekranu 2024-06-2 o 20 26 41](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/5838e146-8621-4bfd-96ad-abaa53eef10a)
 
-Full test results report available [here].
+Full test results report available [here](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/blob/main/Test%20Results%20-%20Tests_in_'HiPUTS_test'.html) or in [GitLab pipline](https://gitlab.ii.agh.edu.pl/g/ncn-scat/HiPUTS/-/jobs/150369).
 
