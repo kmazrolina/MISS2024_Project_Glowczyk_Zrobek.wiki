@@ -23,8 +23,8 @@ In order to solve the problems caused by Complex Crossroads Corrector, we recomm
 (Incorrect placement of traffic lights can be observed)
 
 
-## Tests - adjustments in turning off DeadEndsCorrector Strategy
-The testing was performed to ensure that previously included test cases are passing. 
+## Tests
+Adjustments in turning off DeadEndsCorrector Strategy were made to ensure positive execution of tests. All *not ignored* previously included test cases have passed. 
 
 ### Tests results
 ![Zrzut ekranu 2024-06-2 o 20 26 41](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/5838e146-8621-4bfd-96ad-abaa53eef10a)
