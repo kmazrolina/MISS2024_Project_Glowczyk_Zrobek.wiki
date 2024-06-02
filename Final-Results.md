@@ -20,7 +20,8 @@
 ❎ Collisions (negative distance between vehicles)
 
 ### Documentation in GitLab
-Based on observations made in this project following recommendations have been added to `READEME.md` file in HiPUTS repository:
+Based on observations made in this project following recommendations have been added to `READEME.md` file in HiPUTS repository.
+
 To ensure realistic on-map visualization make following changes to `model_settings.json` file.
 - Remove lines:
 ``` json
