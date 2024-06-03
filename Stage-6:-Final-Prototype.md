@@ -22,6 +22,10 @@ In order to solve the problems caused by Complex Crossroads Corrector, we recomm
 
 (Incorrect placement of traffic lights can be observed)
 
+## Unresolved - collisions (negative distance)
+![Zrzut ekranu 2024-06-2 o 17 11 07](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/340505a5-bfc2-4364-82f7-dbd332c266da)
+
+![Zrzut ekranu 2024-06-2 o 17 11 16](https://github.com/kmazrolina/MISS2024_Project_Glowczyk_Zrobek/assets/121491288/20657399-091f-48ee-87ce-935fc4a18b12)
 
 ## Tests
 Adjustments in turning off DeadEndsCorrector Strategy were made to ensure positive execution of tests. All *not ignored* previously included test cases have passed. 
